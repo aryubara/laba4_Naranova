@@ -1,0 +1,4 @@
+*.o
+lab4
+lab4_dbg
+lab4_bench
